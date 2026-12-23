@@ -1,0 +1,14 @@
+version: 2
+sources:
+  - name: raw_zemlja
+    database: workspace
+    schema: dbt_mtosic
+    tables:
+      - name: bronze_dostave
+        identifier: raw_dostave
+      - name: bronze_kuriri
+        identifier: raw_kurirske_sluzbe
+      - name: bronze_zone
+        identifier: raw_zone_dostave
+      - name: bronze_zone_dodatak
+        identifier: raw_zone_dostave_dodatak
